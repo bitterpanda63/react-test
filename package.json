@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/bitterpanda63/react-test#readme",
   "dependencies": {
-    "react-server-dom-webpack": "^19.1.1"
+    "react-server-dom-webpack": "^19.2.0"
   }
 }
