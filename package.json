@@ -16,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/bitterpanda63/react-test/issues"
   },
-  "homepage": "https://github.com/bitterpanda63/react-test#readme"
+  "homepage": "https://github.com/bitterpanda63/react-test#readme",
+  "dependencies": {
+    "react-server-dom-webpack": "^19.1.1"
+  }
 }
